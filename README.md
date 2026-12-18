@@ -32,53 +32,53 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-17 by Bank of Korea — 43 rates. Updated 2026-12-17.</summary>
+<summary>Table as text: published 2026-12-18 by Bank of Korea — 43 rates. Updated 2026-12-18.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | KRW | reference | 367.8 |
+| AED | KRW | reference | 367.52 |
 | ARS | KRW | reference | 0.83 |
-| AUD | KRW | reference | 862.76 |
-| BDT | KRW | reference | 10.8 |
-| BHD | KRW | reference | 3582.55 |
-| BND | KRW | reference | 1035.61 |
-| BRL | KRW | reference | 234.45 |
-| CAD | KRW | reference | 932.78 |
-| CHF | KRW | reference | 1547.57 |
-| CNY | KRW | reference | 200.82 |
-| CZK | KRW | reference | 58.81 |
-| DKK | KRW | reference | 192.79 |
-| EGP | KRW | reference | 24.92 |
-| EUR | KRW | reference | 1441.17 |
-| GBP | KRW | reference | 1723.28 |
-| HKD | KRW | reference | 172.4 |
-| HUF | KRW | reference | 3.93 |
-| IDR | KRW | reference | 0.0735 |
-| ILS | KRW | reference | 398.68 |
-| INR | KRW | reference | 14.67 |
-| JOD | KRW | reference | 1905.22 |
-| JPY | KRW | reference | 8.3275 |
-| KWD | KRW | reference | 4358.12 |
-| KZT | KRW | reference | 2.89 |
+| AUD | KRW | reference | 870.28 |
+| BDT | KRW | reference | 10.84 |
+| BHD | KRW | reference | 3580.16 |
+| BND | KRW | reference | 1037.39 |
+| BRL | KRW | reference | 238.28 |
+| CAD | KRW | reference | 934.93 |
+| CHF | KRW | reference | 1556.89 |
+| CNY | KRW | reference | 200.75 |
+| CZK | KRW | reference | 59.1 |
+| DKK | KRW | reference | 193.72 |
+| EGP | KRW | reference | 24.93 |
+| EUR | KRW | reference | 1448.31 |
+| GBP | KRW | reference | 1726.52 |
+| HKD | KRW | reference | 172.3 |
+| HUF | KRW | reference | 3.96 |
+| IDR | KRW | reference | 0.0733 |
+| ILS | KRW | reference | 406.49 |
+| INR | KRW | reference | 14.63 |
+| JOD | KRW | reference | 1903.95 |
+| JPY | KRW | reference | 8.3572 |
+| KWD | KRW | reference | 4351.71 |
+| KZT | KRW | reference | 2.91 |
 | MNT | KRW | reference | 0.37 |
-| MXN | KRW | reference | 67.58 |
-| MYR | KRW | reference | 323.08 |
-| NOK | KRW | reference | 133.14 |
-| NZD | KRW | reference | 718.22 |
-| PHP | KRW | reference | 21.07 |
+| MXN | KRW | reference | 67.75 |
+| MYR | KRW | reference | 322.75 |
+| NOK | KRW | reference | 134.79 |
+| NZD | KRW | reference | 721.59 |
+| PHP | KRW | reference | 21.05 |
 | PKR | KRW | reference | 4.88 |
-| PLN | KRW | reference | 322.57 |
-| QAR | KRW | reference | 370.49 |
-| RUB | KRW | reference | 16.12 |
-| SAR | KRW | reference | 359.97 |
-| SEK | KRW | reference | 126.76 |
-| SGD | KRW | reference | 1035.61 |
-| THB | KRW | reference | 39.72 |
-| TRY | KRW | reference | 26.34 |
-| TWD | KRW | reference | 40.83 |
-| USD | KRW | reference | 1350.8 |
-| VND | KRW | reference | 0.0518 |
-| ZAR | KRW | reference | 76.2 |
+| PLN | KRW | reference | 325.56 |
+| QAR | KRW | reference | 370.2 |
+| RUB | KRW | reference | 16.19 |
+| SAR | KRW | reference | 359.81 |
+| SEK | KRW | reference | 128 |
+| SGD | KRW | reference | 1037.39 |
+| THB | KRW | reference | 39.63 |
+| TRY | KRW | reference | 26.28 |
+| TWD | KRW | reference | 40.76 |
+| USD | KRW | reference | 1349.9 |
+| VND | KRW | reference | 0.0517 |
+| ZAR | KRW | reference | 76.37 |
 
 </details>
 
